@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hormone Harmony - Your comprehensive guide to women's wellness through cycle syncing, hormone balancing, stress management, and biohacking routines.">
+    <meta name="keywords" content="women's wellness, hormone balance, cycle syncing, biohacking, stress management, women's health, hormone diet">
+    <meta name="author" content="Hormone Harmony">
+    <meta property="og:title" content="Hormone Harmony - Women's Wellness Guide">
+    <meta property="og:description" content="Discover the science of women's wellness through cycle syncing, hormone balancing, and biohacking routines.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hormoneharmony.com">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Hormone Harmony - Women's Wellness Guide">
+    <meta name="twitter:description" content="Master your cycle, balance hormones, and optimize wellness with science-backed strategies.">
+    
+    <title>Hormone Harmony - Women's Wellness Guide</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        header {
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(10px);
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        }
+        
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            gap: 2rem;
+            flex-wrap: wrap;
+            padding: 0 1rem;
+        }
+        
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            padding: 0.75rem 1.5rem;
+            border-radius: 25px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+            font-size: 1rem;
+            letter-spacing: 0.5px;
+        }
+        
+        nav a:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding-top: 80px;
+        }
+        
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            animation: fadeInUp 1s ease;
+        }
+        
+        .hero p {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            animation: fadeInUp 1s ease 0.2s both;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(45deg, #ff6b6b, #ff8e8e);
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            animation: fadeInUp 1s ease 0.4s both;
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+        
+        section {
+            padding: 4rem 0;
+            background: white;
+            margin: 2rem 0;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .section-title {
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 3rem;
+            color: #667eea;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        
+        .card {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 2rem;
+            border-radius: 15px;
+            transition: transform 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .card h3 {
+            color: #667eea;
+            margin-bottom: 1rem;
+        }
+        
+        .cycle-phases {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+        
+        .phase {
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+            padding: 1.5rem;
+            border-radius: 15px;
+            text-align: center;
+            color: white;
+        }
+        
+        .phase h4 {
+            margin-bottom: 0.5rem;
+        }
+        
+        .food-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .food-item {
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            padding: 1.5rem;
+            border-radius: 15px;
+            text-align: center;
+        }
+        
+        .stress-techniques {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+        
+        .technique {
+            background: linear-gradient(135deg, #d299c2 0%, #fef9d7 100%);
+            padding: 1.5rem;
+            border-radius: 15px;
+            text-align: center;
+        }
+        
+        .biohack-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        
+        .biohack-card {
+            background: linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%);
+            color: white;
+            padding: 2rem;
+            border-radius: 15px;
+        }
+        
+        .image-placeholder {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(45deg, #ddd, #eee);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 1rem 0;
+            color: #666;
+            font-style: italic;
+        }
+        
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 4rem;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero p {
+                font-size: 1.2rem;
+            }
+            
+            .cycle-phases {
+                grid-template-columns: 1fr;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#cycle-syncing">Cycle Syncing</a></li>
+                <li><a href="#hormone-diet">Hormone Diet</a></li>
+                <li><a href="#stress-management">Stress Management</a></li>
+                <li><a href="#biohacking">Biohacking</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Hormone Harmony</h1>
+            <p>Master Your Cycle, Balance Your Hormones, Transform Your Life</p>
+            <a href="#cycle-syncing" class="cta-button">Start Your Journey</a>
+        </div>
+    </section>
+
+    <div class="container">
+        <section id="cycle-syncing">
+            <h2 class="section-title">Cycle Syncing: Your Natural Rhythm Guide</h2>
+            
+            <p>Cycle syncing is the revolutionary practice of aligning your lifestyle, diet, exercise, and work with your menstrual cycle's natural phases. This science-backed approach recognizes that women's bodies operate on a 28-day infradian rhythm, unlike men's 24-hour circadian rhythm.</p>
+            
+            <div class="image-placeholder">Cycle Syncing Visualization - Four Phases of Menstrual Cycle</div>
+            
+            <h3>The Four Phases of Your Cycle</h3>
+            <div class="cycle-phases">
+                <div class="phase">
+                    <h4>Menstrual Phase (Days 1-5)</h4>
+                    <p>Hormones at lowest</p>
+                    <p>Focus: Rest & Reflection</p>
+                </div>
+                <div class="phase">
+                    <h4>Follicular Phase (Days 6-14)</h4>
+                    <p>Rising estrogen</p>
+                    <p>Focus: New Beginnings</p>
+                </div>
+                <div class="phase">
+                    <h4>Ovulatory Phase (Days 15-17)</h4>
+                    <p>Peak estrogen</p>
+                    <p>Focus: Communication</p>
+                </div>
+                <div class="phase">
+                    <h4>Luteal Phase (Days 18-28)</h4>
+                    <p>Rising progesterone</p>
+                    <p>Focus: Completion</p>
+                </div>
+            </div>
+            
+            <h3>How to Sync Your Life</h3>
+            <div class="grid">
+                <div class="card">
+                    <h3>Exercise Syncing</h3>
+                    <p><strong>Menstrual:</strong> Gentle yoga, walking</p>
+                    <p><strong>Follicular:</strong> High-intensity workouts, strength training</p>
+                    <p><strong>Ovulatory:</strong> Group fitness, cardio</p>
+                    <p><strong>Luteal:</strong> Moderate exercise, pilates</p>
+                </div>
+                <div class="card">
+                    <h3>Nutrition Timing</h3>
+                    <p>Adjust your macronutrient ratios based on each phase's hormonal needs. Increase iron during menstruation, boost estrogen-supporting foods during follicular phase.</p>
+                </div>
+                <div class="card">
+                    <h3>Work Optimization</h3>
+                    <p>Schedule important presentations during ovulation when communication skills peak. Use luteal phase for detail-oriented tasks and completion.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="hormone-diet">
+            <h2 class="section-title">Hormone-Balancing Diet: Food as Medicine</h2>
+            
+            <p>Your diet is the foundation of hormonal health. Specific nutrients directly impact hormone production, metabolism, and receptor sensitivity. Understanding which foods support each hormone can transform your health from the inside out.</p>
+            
+            <div class="image-placeholder">Hormone-Balancing Foods - Colorful Array of Vegetables, Seeds, and Healthy Fats</div>
+            
+            <h3>Key Hormone-Balancing Nutrients</h3>
+            <div class="food-grid">
+                <div class="food-item">
+                    <h4>Omega-3 Fatty Acids</h4>
+                    <p>Found in: Salmon, chia seeds, walnuts</p>
+                    <p>Benefits: Reduces inflammation, supports progesterone production</p>
+                </div>
+                <div class="food-item">
+                    <h4>Zinc</h4>
+                    <p>Found in: Pumpkin seeds, oysters, beef</p>
+                    <p>Benefits: Essential for FSH and LH production</p>
+                </div>
+                <div class="food-item">
+                    <h4>Magnesium</h4>
+                    <p>Found in: Dark chocolate, spinach, almonds</p>
+                    <p>Benefits: Regulates cortisol, supports progesterone</p>
+                </div>
+                <div class="food-item">
+                    <h4>B-Vitamins</h4>
+                    <p>Found in: Eggs, leafy greens, nutritional yeast</p>
+                    <p>Benefits: Supports liver detoxification of excess hormones</p>
+                </div>
+                <div class="food-item">
+                    <h4>Cruciferous Vegetables</h4>
+                    <p>Found in: Broccoli, cauliflower, Brussels sprouts</p>
+                    <p>Benefits: Contains DIM for estrogen metabolism</p>
+                </div>
+                <div class="food-item">
+                    <h4>Adaptogens</h4>
+                    <p>Found in: Maca, ashwagandha, holy basil</p>
+                    <p>Benefits: Regulates HPA axis, balances cortisol</p>
+                </div>
+            </div>
+            
+            <h3>Phase-Specific Eating</h3>
+            <div class="grid">
+                <div class="card">
+                    <h3>Menstrual Phase Foods</h3>
+                    <ul>
+                        <li>Iron-rich foods (grass-fed beef, spinach)</li>
+                        <li>Warming spices (ginger, cinnamon)</li>
+                        <li>Hydrating foods (cucumber, watermelon)</li>
+                        <li>Anti-inflammatory foods (turmeric, berries)</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Follicular Phase Foods</h3>
+                    <ul>
+                        <li>Estrogen-supporting foods (flax seeds, fermented soy)</li>
+                        <li>Fresh, light foods (sprouts, leafy greens)</li>
+                        <li>Energy-boosting foods (quinoa, sweet potato)</li>
+                        <li>Detox-supporting foods (beets, dandelion greens)</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Luteal Phase Foods</h3>
+                    <ul>
+                        <li>Progesterone-supporting foods (vitamin B6-rich foods)</li>
+                        <li>Complex carbohydrates (brown rice, oats)</li>
+                        <li>Magnesium-rich foods (dark chocolate, pumpkin seeds)</li>
+                        <li>Satiating healthy fats (avocado, nuts)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="stress-management">
+            <h2 class="section-title">Stress Management: Cortisol Control</h2>
+            
+            <p>Chronic stress disrupts the delicate balance of your entire endocrine system. When cortisol remains elevated, it can suppress progesterone, increase estrogen dominance, and create insulin resistance. Mastering stress management is crucial for hormonal harmony.</p>
+            
+            <div class="image-placeholder">Stress Management Techniques - Meditation, Deep Breathing, Nature Walks</div>
+            
+            <h3>The Stress-Hormone Connection</h3>
+            <p>Your HPA (hypothalamic-pituitary-adrenal) axis responds to stress by releasing cortisol. While this is adaptive short-term, chronic activation leads to:</p>
+            <ul>
+                <li>Suppressed progesterone production</li>
+                <li>Estrogen dominance</li>
+                <li>Thyroid hormone disruption</li>
+                <li>Insulin resistance</li>
+                <li>Disrupted sleep cycles</li>
+            </ul>
+            
+            <h3>Evidence-Based Stress Reduction Techniques</h3>
+            <div class="stress-techniques">
+                <div class="technique">
+                    <h4>Box Breathing</h4>
+                    <p>4-4-4-4 pattern reduces cortisol within minutes</p>
+                </div>
+                <div class="technique">
+                    <h4>Forest Bathing</h4>
+                    <p>20 minutes in nature lowers stress hormones by 20%</p>
+                </div>
+                <div class="technique">
+                    <h4>Yoga Nidra</h4>
+                    <p>45-minute practice equals 3 hours of deep sleep</p>
+                </div>
+                <div class="technique">
+                    <h4>Adaptogenic Herbs</h4>
+                    <p>Ashwagandha reduces cortisol by up to 30%</p>
+                </div>
+                <div class="technique">
+                    <h4>Cold Therapy</h4>
+                    <p>Cold showers increase stress resilience</p>
+                </div>
+                <div class="technique">
+                    <h4>Gratitude Practice</h4>
+                    <p>Daily journaling rewires stress response</p>
+                </div>
+            </div>
+            
+            <h3>Daily Stress Management Protocol</h3>
+            <div class="grid">
+                <div class="card">
+                    <h3>Morning Routine (5-10 minutes)</h3>
+                    <ol>
+                        <li>Wake up without screens for first 30 minutes</li>
+                        <li>10 deep belly breaths</li>
+                        <li>Set positive intention for the day</li>
+                        <li>Hydrate with lemon water</li>
+                    </ol>
+                </div>
+                <div class="card">
+                    <h3>Midday Reset (2-5 minutes)</h3>
+                    <ol>
+                        <li>Step away from work</li>
+                        <li>Practice 4-7-8 breathing</li>
+                        <li>Quick stretch or walk</li>
+                        <li>Herbal tea break</li>
+                    </ol>
+                </div>
+                <div class="card">
+                    <h3>Evening Wind-Down (30-60 minutes)</h3>
+                    <ol>
+                        <li>No screens 1 hour before bed</li>
+                        <li>Warm bath with Epsom salts</li>
+                        <li>Gratitude journaling</li>
+                        <li>Gentle stretching or yoga</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <section id="biohacking">
+            <h2 class="section-title">Biohacking Routines: Optimize Your Biology</h2>
+            
+            <p>Biohacking for women's hormonal health involves using science-based interventions to optimize your body's natural rhythms. These evidence-based techniques can enhance hormone production, improve metabolic function, and increase overall vitality.</p>
+            
+            <div class="image-placeholder">Biohacking Tools - Red Light Therapy, Sleep Tracking, Cold Therapy</div>
+            
+            <h3>Advanced Biohacking Protocols</h3>
+            <div class="biohack-grid">
+                <div class="biohack-card">
+                    <h3>Light Therapy</h3>
+                    <p><strong>Red Light Therapy:</strong> 10-20 minutes daily improves mitochondrial function and supports hormone production. Use 660nm red light for thyroid support and 850nm near-infrared for cellular energy.</p>
+                    <p><strong>Circadian Lighting:</strong> Use blue light blocking glasses after sunset and bright light exposure within 30 minutes of waking.</p>
+                </div>
+                <div class="biohack-card">
+                    <h3>Temperature Therapy</h3>
+                    <p><strong>Cold Therapy:</strong> Cold showers (60°F) for 2-3 minutes increase brown fat activation and improve insulin sensitivity. Best during follicular phase.</p>
+                    <p><strong>Heat Therapy:</strong> Infrared sauna sessions (140°F) for 20-30 minutes support detoxification and growth hormone release. Ideal during luteal phase.</p>
+                </div>
+                <div class="biohack-card">
+                    <h3>Sleep Optimization</h3>
+                    <p><strong>Sleep Tracking:</strong> Use Oura ring or similar to monitor sleep stages, HRV, and temperature variations across your cycle.</p>
+                    <p><strong>Chronotherapy:</strong> Adjust sleep timing based on your cycle phase - earlier bedtime during luteal phase.</p>
+                </div>
+                <div class="biohack-card">
+                    <h3>Nutritional Timing</h3>
+                    <p><strong>Intermittent Fasting:</strong> 12-14 hour fasts during follicular phase, 10-12 hours during luteal phase to support progesterone.</p>
+                    <p><strong>Nutrient Timing:</strong> Consume carbs later in the day during luteal phase to support serotonin production.</p>
+                </div>
+                <div class="biohack-card">
+                    <h3>Supplement Stack</h3>
+                    <p><strong>Cycle-Specific:</strong></p>
+                    <ul>
+                        <li>Follicular: NAC, CoQ10 for egg quality</li>
+                        <li>Luteal: Magnesium glycinate, vitamin B6</li>
+                        <li>Menstrual: Iron, vitamin C for absorption</li>
+                    </ul>
+                </div>
+                <div class="biohack-card">
+                    <h3>Exercise Timing</h3>
+                    <p><strong>Hormone-Optimized Training:</strong></p>
+                    <ul>
+                        <li>Follicular: HIIT, heavy lifting</li>
+                        <li>Ovulatory: Plyometrics, power training</li>
+                        <li>Luteal: Moderate strength, yoga</li>
+                        <li>Menstrual: Gentle movement, walking</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <h3>Weekly Biohacking Schedule</h3>
+            <div class="grid">
+                <div class="card">
+                    <h3>Monday - Friday</h3>
+                    <ul>
+                        <li>Morning red light therapy (10 min)</li>
+                        <li>Cold shower protocol</li>
+                        <li>Circadian light exposure</li>
+                        <li>HRV monitoring</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Weekend</h3>
+                    <ul>
+                        <li>Infrared sauna session</li>
+                        <li>Extended nature exposure</li>
+                        <li>Meal prep for hormone support</li>
+                        <li>Cycle tracking review</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Hormone Harmony. Empowering women through science-backed wellness.</p>
+            <p>Remember: Always consult with healthcare providers before making significant changes to your health routine.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Add scroll effect to header
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.background = 'rgba(255, 255, 255, 0.2)';
+            } else {
+                header.style.background = 'rgba(255, 255, 255, 0.1)';
+            }
+        });
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all cards for animation
+        document.querySelectorAll('.card, .biohack-card, .food-item, .technique').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
